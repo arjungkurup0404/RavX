@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RavX local data (never commit databases or tokens)
+*.db
+config/*.db
+token*.json
+credentials*.json
